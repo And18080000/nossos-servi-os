@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+  <link rel="stylesheet" href="style.css">
+  <title>System Explorer Service A&M | @coding.stella</title>
+</head>
+<body>
+  <audio id="somHover" src="https://res.cloudinary.com/dae7br7lb/video/upload/v1754410880/0804_1_fljsmk.mp3" preload="auto"></audio>
+  <audio id="somClick" src="https://res.cloudinary.com/dae7br7lb/video/upload/v1754344436/suond_03_smvohh.mp3" preload="auto"></audio>
+  
+  <h1 class='logo'>
+    Service explorer A&M 
+    <span>Produções</span>
+  </h1>
+
+  <input class='planet9' id='pluto' type='radio' name='planet'>
+  <label class='menu pluto' for='pluto' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>ROTEIRIZAÇÃO CRIATIVA</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <input class='planet8' id='neptune' type='radio' name='planet'>
+  <label class='menu neptune' for='neptune' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>PRODUÇÃO DE PODCAST</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <input class='planet7' id='uranus' type='radio' name='planet'>
+  <label class='menu uranus' for='uranus' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>EVENTOS INESQUECÍVEIS</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <input class='planet6' id='saturn' type='radio' name='planet'>
+  <label class='menu saturn' for='saturn' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>INSTITUCIONAIS CINEMÁTICOS</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <input class='planet5' id='jupiter' type='radio' name='planet'>
+  <label class='jupiter menu' for='jupiter' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>DEPOIMENTOS QUE CONVERTEM</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <input class='planet4' id='mars' type='radio' name='planet' checked='checked'>
+  <label class='mars menu' for='mars' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>LIVES PROFISSIONAIS</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <input class='planet3' id='earth' type='radio' name='planet' checked='checked'>
+  <label class='earth menu' for='earth' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>REAL TIME EDIT EM EVENTOS</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <input class='planet2' id='venus' type='radio' name='planet' checked='checked'>
+  <label class='menu venus' for='venus' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>EDIÇÃO DE CONTEÚDO MOBILE</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <input class='planet1' id='mercury' type='radio' name='planet' checked='checked'>
+  <label class='menu mercury' for='mercury' onmouseenter="playSound('somHover')" onclick="playSound('somClick')">
+    <div class='preview'></div>
+    <div class='info'><h2><div class='pip'></div>REELS DE ALTA PERFORMANCE</h2><h3>A&M Produções</h3></div>
+  </label>
+
+  <div class='solar'>
+    <div class='solar_systm'>
+      <div class='mercury planet'>
+        <div class='mercury planet_description'>
+          <h2>01</h2><h1>REELS DE ALTA PERFORMANCE</h1>
+          <p>Criamos Reels com foco total em engajamento, estética e impacto. Cada segundo é pensado para prender a atenção.</p>
+          <label for='readMercury'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+    <div class='solar_systm'>
+      <div class='planet venus'>
+        <div class='planet_description venus'>
+          <h2>02</h2><h1>EDIÇÃO DE CONTEÚDO MOBILE</h1>
+          <p>Transformamos vídeos brutos em peças poderosas para celular. A A&M Produções edita com precisão, estética e foco total no consumo mobile.</p>
+          <label for='readVenus'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+    <div class='solar_systm'>
+      <div class='earth planet'>
+        <div class='moon moon'><h3>🎥</h3><h2>🎬</h2></div><div class='m trajectory'></div>
+        <div class='earth planet_description'>
+          <h2>03</h2><h1>REAL TIME EDIT EM EVENTOS</h1>
+          <p>Enquanto o evento acontece, a A&M Produções já está editando. Entregamos vídeos prontos no mesmo dia, com agilidade e qualidade impressionantes.</p>
+          <label for='readEarth'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+    <div class='solar_systm'>
+      <div class='mars planet'>
+        <div class='deimos moon'><h2>🎥</h2></div><div class='d trajectory'></div>
+        <div class='moon phoebos'><h2>🎥</h2></div><div class='p trajectory'></div>
+        <div class='mars planet_description'>
+          <h2>04</h2><h1>LIVES PROFISSIONAIS</h1>
+          <p>A A&M Produções transforma suas transmissões ao vivo em experiências visuais impactantes, com qualidade de imagem, som e estabilidade de internet impecáveis.</p>
+          <label for='readMars'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+    <div class='solar_systm'>
+      <div class='jupiter planet'>
+        <div class='lo moon'><h2>🎥</h2></div><div class='europa moon'><h2>🎙️</h2></div><div class='ganymede moon'><h2>🎬</h2></div>
+        <div class='lop trajectory'></div><div class='eu trajectory'></div><div class='ga trajectory'></div>
+        <div class='jupiter planet_description'>
+          <h2>05</h2><h1>DEPOIMENTOS QUE CONVERTEM</h1>
+          <p>Nada gera mais confiança do que um bom depoimento. A A&M Produções capta relatos reais, emocionantes e estratégicos para valorizar sua marca.</p>
+          <label for='readJupiter'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+    <div class='solar_systm'>
+      <div class='planet saturn'>
+        <div class='moon titan'><h2>🎥</h2></div><div class='dione moon'><h2>🎬</h2></div><div class='enceladus moon'><h2>📽️</h2></div>
+        <div class='ti trajectory'></div><div class='di trajectory'></div><div class='enc trajectory'></div>
+        <div class='planet_description saturn'>
+          <h2>06</h2><h1>INSTITUCIONAIS CINEMÁTICOS</h1>
+          <p>A união entre a narrativa institucional e a estética do cinema. A A&M Produções transforma a essência da sua marca em um verdadeiro filme.</p>
+          <label for='readSaturn'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+    <div class='solar_systm'>
+      <div class='planet uranus'>
+        <div class='miranda moon'><h2>🎥</h2></div><div class='ariel moon'><h2>🎬</h2></div><div class='moon umbriel'><h2>📽️</h2></div>
+        <div class='mir trajectory'></div><div class='ari trajectory'></div><div class='trajectory umb'></div>
+        <div class='planet_description uranus'>
+          <h2>07</h2><h1>EVENTOS INESQUECÍVEIS</h1>
+          <p>A&M Produções transforma casamentos e debutantes em filmes que duram para sempre.</p>
+          <label for='readUranus'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+    <div class='solar_systm'>
+      <div class='neptune planet'>
+        <div class='moon triton'></div><div class='moon proteus'></div><div class='moon nereid'></div>
+        <div class='trajectory tri'></div><div class='pro trajectory'></div><div class='ner trajectory'></div>
+        <div class='neptune planet_description'>
+          <h2>08</h2><h1>PRODUÇÃO DE PODCAST</h1>
+          <p>A&M Produções transforma seu podcast com qualidade de estúdio, onde você estiver.</p>
+          <label for='readNeptune'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+    <div class='solar_systm'>
+      <div class='planet pluto'>
+        <div class='planet_description pluto'>
+          <h2>09</h2><h1>ROTEIRIZAÇÃO CRIATIVA</h1>
+          <p>Por trás de todo grande vídeo existe uma boa ideia. A A&M Produções transforma objetivos em roteiros envolventes, com começo, meio e fim.</p>
+          <label for='readPluto'><a onmouseenter="playSound('somHover')" onclick="playSound('somClick')">click para ver Trabalho</a></label>
+        </div><div class='overlay'></div>
+      </div>
+    </div>
+  </div>
+
+  <input class='read' id='readMercury' type='radio' name='mercuryRead'>
+  <label class='closeBig' for='closeMercury' onclick="playSound('somClick')"></label>
+  <input class='read' id='closeMercury' type='radio' name='mercuryRead'>
+  <div class='panel'>
+    <h1>REELS DE ALTA PERFORMANCE</h1>
+    <p>Os Reels são o coração do engajamento nas redes sociais — e a A&M Produções domina essa linguagem. Com cortes rápidos, transições inteligentes e uma identidade visual marcante, cada vídeo é feito sob medida para destacar marcas e personalidades em segundos.</p>
+    <h2>FORMATOS OTIMIZADOS PARA MOBILE.</h2>
+    <p>Os vídeos são criados no formato vertical (9:16), com legendas animadas e recursos visuais que garantem retenção em plataformas como Instagram e TikTok.</p>
+    <h2>EDITORIAL ESTRATÉGICO</h2>
+    <p>Nosso time edita os vídeos com foco no storytelling, timing de tendência e ritmo, alinhando cada conteúdo à estratégia de quem contrata.</p>
+    <h2>EDIÇÃO EXPRESSA</h2>
+    <p>Clientes com prazos curtos contam com a agilidade da A&M Produções: entregamos vídeos em tempo recorde, com qualidade de ponta.</p><br>
+  </div>
+
+  <input class='read' id='readVenus' type='radio' name='venusRead'>
+  <label class='closeBig' for='closeVenus' onclick="playSound('somClick')"></label>
+  <input class='read' id='closeVenus' type='radio' name='venusRead'>
+  <div class='panel'>
+    <h1>EDIÇÃO DE CONTEÚDO MOBILE</h1>
+    <p>A era mobile exige vídeos rápidos, impactantes e otimizados para telas pequenas. A A&M Produções cuida da pós-produção de vídeos enviados pelos próprios clientes, entregando edições profissionais que se destacam nas redes.</p>
+    <h2>VOCÊ ENVIA, NÓS TRANSFORMAMOS</h2>
+    <p>Basta nos enviar seus vídeos — seja filmado no celular ou câmera — e nossa equipe transforma o material em algo pronto para impactar.</p>
+    <h2>LEGENDAS, MÚSICAS E ANIMAÇÕES</h2>
+    <p>Adicionamos legendas criativas, trilhas sonoras envolventes, filtros e efeitos visuais para que seu conteúdo tenha a cara da internet de hoje.</p>
+    <h2>CONTEÚDO VERTICAL E OTIMIZADO</h2>
+    <p>Todo o material é tratado para funcionar perfeitamente em stories, reels, shorts ou TikTok, com foco na retenção e clareza.</p>
+    <h2>EDIÇÃO SEM GRAVAÇÃO</h2>
+    <p>Ideal para influenciadores, experts, empresas e criadores que já possuem gravações, mas precisam de um toque profissional da A&M Produções na edição.</p><br>
+  </div>
+
+  <input class='read' id='readEarth' type='radio' name='earthRead'>
+  <label class='closeBig' for='closeEarth' onclick="playSound('somClick')"></label>
+  <input class='read' id='closeEarth' type='radio' name='earthRead'>
+  <div class='panel'>
+    <h1>REAL TIME EDIT EM EVENTOS</h1>
+    <p>Com a edição em tempo real da A&M Produções, o seu evento é gravado e transformado em conteúdo instantâneo. Enquanto o público ainda está no local, os primeiros vídeos já estão prontos para serem compartilhados.</p>
+    <img src='https://res.cloudinary.com/dae7br7lb/image/upload/v1754323760/aem_disgner_vqoz48.png' alt='Edição em tempo real no evento'>
+    <h2>EDIÇÃO DURANTE O EVENTO</h2>
+    <p>Montamos uma estação de edição no próprio local. Nossos profissionais captam e editam simultaneamente, entregando Reels, stories ou vídeos highlights no mesmo dia.</p>
+    <h2>ENGAJAMENTO IMEDIATO</h2>
+    <p>O vídeo já é publicado enquanto o evento ainda está acontecendo, aproveitando o calor do momento para gerar mais engajamento, alcance e repercussão online.</p>
+    <h2>PERFEITO PARA EVENTOS CORPORATIVOS, FEIRAS E WORKSHOPS</h2>
+    <p>Ideal para empresas que precisam mostrar inovação, agilidade e presença digital ativa. A A&M Produções garante que sua marca esteja um passo à frente.</p>
+    <h2>AGILIDADE COM QUALIDADE</h2>
+    <p>Mesmo com a velocidade, mantemos nosso padrão de excelência. Imagem tratada, trilha sonora certa e cortes impactantes — tudo entregue em horas, não dias.</p>
+  </div>
+
+  <input class='read' id='readMars' type='radio' name='marsRead'>
+  <label class='closeBig' for='closeMars' onclick="playSound('somClick')"></label>
+  <input class='read' id='closeMars' type='radio' name='marsRead'>
+  <div class='panel'>
+    <h1>LIVES PROFISSIONAIS</h1>
+    <p>Transmissões ao vivo exigem muito mais do que apenas apertar um botão. Com a estrutura da A&M Produções, suas lives ganham cara de programa de TV, com câmeras profissionais, cortes ao vivo e estabilidade total.</p>
+    <img src="https://res.cloudinary.com/dae7br7lb/image/upload/v1754324417/aem_disgner_02_brwe9r.png">
+    <h2>MULTICÂMERAS E PRODUÇÃO AO VIVO</h2>
+    <p>Utilizamos câmeras em diferentes ângulos, com direção ao vivo e transições dinâmicas. Tudo é captado e gerenciado por nossa equipe técnica durante a live.</p>
+    <h2>INTERNET SEGURA E ESTABILIZADA</h2>
+    <p>Levamos nossa própria internet dedicada, garantindo estabilidade mesmo em locais de difícil sinal. Nada de travamentos ou quedas.</p>
+    <h2>TRANSMISSÃO PARA QUALQUER PLATAFORMA</h2>
+    <p>Fazemos lives para Instagram, YouTube, Zoom, Teams e outras plataformas. Também oferecemos integração com landing pages e sites personalizados.</p>
+    <h2>DESIGN VISUAL E IDENTIDADE</h2>
+    <p>Inserimos vinhetas, nomes, legendas, abertura, encerramento e identidade visual da marca ao vivo — com a assinatura criativa da A&M Produções.</p><br>
+  </div>
+
+  <input class='read' id='readJupiter' type='radio' name='jupiterRead'>
+  <label class='closeBig' for='closeJupiter' onclick="playSound('somClick')"></label>
+  <input class='read' id='closeJupiter' type='radio' name='jupiterRead'>
+  <div class='panel'>
+    <h1>Depoimentos que Convertem</h1>
+    <p>Depoimentos em vídeo são ferramentas poderosas de prova social. A A&M Produções transforma a fala dos seus clientes em vídeos envolventes, sinceros e impactantes, ideais para sites, redes sociais e campanhas.</p>
+    <img src="https://res.cloudinary.com/dae7br7lb/image/upload/v1754325728/aem_disgner_03_j4jjzt.png" alt="Depoimento em vídeo A&M Produções">
+    <h2>Ambiente Controlado e Profissional</h2>
+    <p>Gravamos os depoimentos com iluminação adequada, som limpo e direção de cena para que o cliente se sinta confortável e fale com autenticidade.</p>
+    <h2>Roteirização Natural</h2>
+    <p>Orientamos o entrevistado com perguntas leves e espontâneas que extraem o melhor da fala, sem parecer ensaiado ou forçado.</p>
+    <h2>Emoção e Veracidade</h2>
+    <p>Captamos emoção genuína — sorrisos, histórias reais, gratidão e empolgação — que conectam o espectador à sua marca de forma humana.</p>
+    <h2>Uso Estratégico</h2>
+    <p>Os vídeos de depoimentos produzidos pela A&M Produções são ideais para páginas de vendas, pós-eventos, anúncios e reforço de autoridade.</p><br>
+  </div>
+
+  <input class='read' id='readSaturn' type='radio' name='saturnRead'>
+  <label class='closeBig' for='closeSaturn' onclick="playSound('somClick')"></label>
+  <input class='read' id='closeSaturn' type='radio' name='saturnRead'>
+  <div class='panel'>
+    <h1>INSTITUCIONAIS CINEMÁTICOS</h1>
+    <p>Muito além de vídeos corporativos. A A&M Produções produz filmes institucionais com linguagem cinematográfica, tornando a história da sua empresa inspiradora, envolvente e memorável.</p>
+    <p>Transformamos seu propósito, história, processos e conquistas em um vídeo que emociona e transmite confiança — seja para investidores, parceiros ou clientes.</p>
+    <h2>CONSTRUÇÃO DE ROTEIRO PERSONALIZADO</h2>
+    <p>Antes de gravar, criamos um roteiro que traduz sua missão, valores e diferenciais de forma emocional e estratégica. Nada de vídeos genéricos — aqui é storytelling de verdade.</p>
+    <h2>IMAGEM CINEMATOGRÁFICA</h2>
+    <p>Utilizamos câmeras profissionais, lentes específicas e movimentos de câmera suaves (como slider e drone) para entregar um visual de cinema, com cores e enquadramentos impactantes.</p>
+    <h2>VOZ, SOM E TRILHA QUE TOCAM</h2>
+    <p>A trilha sonora é cuidadosamente escolhida para guiar a emoção, e podemos incluir narração profissional, além de captação de som ambiente de alta fidelidade.</p>
+    <h2>VERSÕES CURTAS E COMPLETAS</h2>
+    <p>Entregamos a versão principal do vídeo institucional e variações reduzidas (teasers, cortes para redes sociais, etc), todas com a qualidade A&M Produções.</p><br>
+  </div>
+
+  <input class='read' id='readUranus' type='radio' name='uranusRead'>
+  <label class='closeBig' for='closeUranus' onclick="playSound('somClick')"></label>
+  <input class='read' id='closeUranus' type='radio' name='uranusRead'>
+  <div class='panel'>
+    <h1>EVENTOS INESQUECÍVEIS</h1>
+    <p>Casamentos e festas de debutante são capítulos especiais na vida de uma família — e a A&M Produções registra cada detalhe com sensibilidade e qualidade cinematográfica.</p>
+    <h2>CAPTAÇÃO DISCRETA E PRECISA</h2>
+    <p>Nossa equipe trabalha com leveza e discrição, captando emoções reais, sorrisos espontâneos e todos os momentos importantes do evento, sem interferir no clima da festa.</p>
+    <h2>EDIÇÃO QUE CONTA UMA HISTÓRIA</h2>
+    <p>O vídeo final é editado como um filme emocionante, com narrativa envolvente, trilha sonora personalizada e cortes que realçam a emoção do dia.</p>
+    <h2>DRONE, CÂMERAS 4K E SOM PROFISSIONAL</h2>
+    <p>Utilizamos drones para planos aéreos incríveis, câmeras de alta definição e microfones dedicados para captar votos, discursos e sons do ambiente com nitidez.</p>
+    <h2>VERSÕES PARA FAMÍLIA E REDES SOCIAIS</h2>
+    <p>Entregamos o vídeo completo e também versões otimizadas para Instagram e WhatsApp — tudo com a identidade visual da A&M Produções.</p>
+    <h2>UM LEGADO EM VÍDEO</h2>
+    <p>Mais do que uma lembrança, nossos filmes se tornam relíquias emocionais que passam de geração em geração.</p><br>
+  </div>
+
+  <input class='read' id='readNeptune' type='radio' name='neptuneRead'>
+  <label class='closeBig' for='closeNeptune' onclick="playSound('somClick')"></label>
+  <input class='read' id='closeNeptune' type='radio' name='neptuneRead'>
+  <div class='panel'>
+    <div>
+      <h1>PRODUÇÃO DE PODCAST</h1>
+      <p>O podcast é uma das mídias que mais cresce — e com a estrutura da A&M Produções, seu conteúdo se destaca com visual moderno, áudio impecável e presença em todas as plataformas.</p>
+      <h2>CAPTAÇÃO COM QUALIDADE DE ESTÚDIO</h2>
+      <p>Levamos até você microfones profissionais, iluminação, câmeras e cenografia para que seu podcast tenha aparência e som de alto nível, mesmo fora do estúdio.</p>
+      <h2>PODCAST EM VÍDEO (VIDEOCAST)</h2>
+      <p>Gravamos o podcast com múltiplas câmeras e edição visual dinâmica, ideal para YouTube e redes sociais. Cada episódio vira conteúdo valioso em diversos formatos.</p>
+      <h2>IDENTIDADE VISUAL COMPLETA</h2>
+      <p>Criamos abertura, vinhetas, lower thirds, identidade gráfica e legendas para reforçar a marca do seu podcast e profissionalizar a apresentação.</p>
+      <h2>DISTRIBUIÇÃO E CORTES PARA REDES</h2>
+      <p>Editamos o episódio completo e também cortes para Instagram, TikTok e YouTube Shorts — aumentando o alcance e engajamento do seu programa.</p>
+      <h2>PARA MARCAS, INFLUENCIADORES E PROFISSIONAIS</h2>
+      <p>Atendemos empresas e criadores que querem transformar conhecimento em autoridade através de uma produção de podcast completa com a assinatura A&M Produções.</p>
+    </div>
+  </div>
+  
+  <input class='read' id='readPluto' type='radio' name='plutoRead'>
+  <label class='closeBig' for='closePluto' onclick="playSound('somClick')"></label>
+  <input class='read' id='closePluto' type='radio' name='plutoRead'>
+  <div class='panel'>
+    <h1>ROTEIRIZAÇÃO CRIATIVA</h1>
+    <p>Antes de apertar o REC, é preciso saber o que dizer e como dizer. A A&M Produções desenvolve roteiros que dão direção, ritmo e clareza para vídeos que realmente comunicam.</p>
+    <h2>ENTENDIMENTO DO OBJETIVO</h2>
+    <p>Nos aprofundamos no propósito do projeto: vender, emocionar, explicar ou inspirar. A partir disso, criamos uma narrativa que funciona.</p>
+    <h2>LINGUAGEM ALINHADA AO PÚBLICO</h2>
+    <p>Escrevemos roteiros com a linguagem certa para seu público-alvo — seja algo institucional, técnico, emocional ou descontraído.</p>
+    <h2>ROTEIRO VISUAL E DE GRAVAÇÃO</h2>
+    <p>Entregamos um documento completo com falas, indicações de cenas, planos de câmera e estrutura de edição, facilitando todo o processo de gravação.</p>
+    <h2>ECONOMIA DE TEMPO E FOCO</h2>
+    <p>Com o roteiro em mãos, o cliente sabe exatamente o que precisa gravar. Isso evita retrabalho e garante mais assertividade na captação.</p>
+    <h2>FUNDAMENTAL PARA VÍDEOS DE ALTO IMPACTO</h2>
+    <p>Campanhas, vídeos corporativos, lançamentos, entrevistas e até reels se tornam muito mais eficazes quando bem roteirizados pela A&M Produções.</p>
+  </div>
+
+  <script>
+    function playSound(soundId) {
+      const sound = document.getElementById(soundId);
+      if (sound) {
+        sound.currentTime = 0; // Reinicia o som para que possa ser tocado várias vezes
+        sound.play();
+      }
+    }
+  </script>
+
+</body>
+</html>
